@@ -1,0 +1,21 @@
+# Python 缓存与产物
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 运行时数据：包含观演人证件号等个人信息，绝不入库
+data/*.json
+data/*.tmp
+data/*.corrupt-*.json
+
+# 运行日志
+logs/
+*.log
+
+# 编辑器与系统文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
